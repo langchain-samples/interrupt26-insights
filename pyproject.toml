@@ -1,0 +1,12 @@
+[project]
+name = "insights"
+version = "0.1.0"
+description = "Synthetic ACME support traces for LangSmith insights demos"
+requires-python = ">=3.10"
+dependencies = [
+    "langsmith",
+    "python-dotenv",
+]
+
+[tool.uv]
+package = false
