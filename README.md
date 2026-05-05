@@ -22,7 +22,7 @@ cp example.env .env
 Grab an API key from [smith.langchain.com](https://smith.langchain.com) (Settings → API Keys), then open `.env` in your editor and paste it as the value for `LANGSMITH_API_KEY`:
 
 ```bash
-open -e .env   # macOS — or: code .env / vim .env / nano .env
+nano .env
 ```
 
 ### 3. Install `uv`
